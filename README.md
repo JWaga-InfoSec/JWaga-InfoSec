@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm JWaga
 
-<!--
-**JWaga-InfoSec/JWaga-InfoSec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Aspiring SOC Analyst | Intelligence-Driven Security
+I am a highly disciplined professional transitioning from **13 years in Law Enforcement (Intelligence & SWAT)** and **Operational Auditing at Amazon (ICQA/ISS)** into the Cybersecurity landscape. My career is built on a foundation of investigative rigor, root-cause analysis, and protecting critical assets.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Doing Now
+- 🎓 **Currently Training:** Informatio Security Analyst with **Correlation One**.
+- 🛠️ **Hands-on Labs:** Building a home lab to simulate threat detection and incident response.
+- 📦 **Amazon GYR2:** Maintaining system data integrity as an **Inventory Storage Specialist (ISS)**.
+
+### 🛠️ Technical Toolkit (In Progress)
+- **Security Tools:** Splunk (SIEM), Wireshark, Nmap, TCPDump.
+- **Frameworks:** MITRE ATT&CK, NIST CSF, CIA Triad.
+- **Operating Systems:** Linux (Kali/Ubuntu), Windows Server, Active Directory.
+- **Methodologies:** Root-Cause Analysis (RCA), Intelligence Gathering, Incident Reporting.
+
+---
+
+### 🤝 Connect with me:
+- **LinkedIn:** [https.linkedin.com/in/jakemar-waga-17b7063ab]
+
+*"13 years of identifying physical threats; now focused on neutralizing digital ones."*
