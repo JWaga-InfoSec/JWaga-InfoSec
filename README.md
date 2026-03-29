@@ -19,6 +19,6 @@ I am a highly disciplined professional transitioning from **13 years in Law Enfo
 ---
 
 ### 🤝 Connect with me:
-- **LinkedIn:** [https.linkedin.com/in/jakemar-waga-17b7063ab]
+- **LinkedIn:** [www.linkedin.com/in/jakemar-waga-17b7063ab]
 
 *"13 years of identifying physical threats; now focused on neutralizing digital ones."*
