@@ -10,14 +10,14 @@ Before this: nearly three years of operational data analysis at Amazon, where th
 
 ### What I build
 
-**Contract Lifecycle AI Integration** — LLM + n8n + PandaDoc, four connected workflows
-An LLM drafts a scope of work from form input; an output parser converts the response into structured data the PandaDoc API can consume, behind a human approval gate. Prompts were iterated against real submissions until the output was consistent enough to depend on, with validation so malformed responses never reach downstream systems. A scheduled process checks every open contract against live status daily and flags what has stalled.
+**[Contract Lifecycle AI Integration](https://github.com/jakemarwaga/contract-lifecycle-ai)** — LLM + n8n + PandaDoc, four connected workflows
+An LLM drafts a scope of work from form input; an output parser converts the response into structured data the PandaDoc API can consume, behind a human approval gate. The model writes the scope and nothing else — legal clauses live in the template where it cannot reach them. A webhook listener and a nightly sweep converge on one shared sub-workflow, so a missed webhook still files the contract.
 
-**AI Classification and Routing** — intake triage
+**[AI Classification and Routing](https://github.com/jakemarwaga/ai-classification-routing)** — intake triage
 An LLM classifies unstructured requests by type and urgency, replacing manual triage and cutting handoff time to seconds. Routing logic acts on the model output, dispatching notifications and vendor assignments down different paths. Failed classifications alert an administrator rather than stalling silently — that came directly out of watching where the model was unreliable in testing.
 
-**Multimodal Data Pipeline** — images and text into one schema
-Ingests images and free-form text, routes each to the appropriate model, and normalizes both outputs into a single structured record written to a datastore. Two very different input types cleaned and mapped into one consistent format, with error branches for unsupported input.
+**[Multimodal Data Pipeline](https://github.com/jakemarwaga/multimodal-data-pipeline)** — images and text into one schema
+Ingests images and free-form text, routes each to the appropriate model, and normalizes both outputs into a single structured record written to a datastore. The vision model only transcribes; both branches converge on one extractor, so adding a third input type means adding one branch, not a second pipeline.
 
 **RAG Knowledge Base** — n8n + Supabase pgvector + OpenAI *(private repo)*
 Watches a document folder, indexes it into a vector store, and answers questions with citations — refusing to answer what it does not have. Includes a nightly cleanup for deleted documents behind a guard that fails closed rather than risk wiping the index.
