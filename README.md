@@ -44,8 +44,8 @@ A green checkmark is not proof that anything happened. Most of what I have learn
 
 Earlier hands-on labs from the Correlation One Amazon CYBR program — Splunk, network telemetry, detection engineering:
 
-- [SOC-Analyst-Detection-Lab](https://github.com/JWaga-InfoSec/SOC-Analyst-Detection-Lab) — end-to-end SOC pipeline: Splunk SIEM, Sysmon, detection rules
-- [SOC-Lab-Network-Detection-Telemetry-Analysis](https://github.com/JWaga-InfoSec/SOC-Lab-Network-Detection-Telemetry-Analysis) — network detection and telemetry analysis
+- [SOC-Analyst-Detection-Lab](https://github.com/jakemarwaga/SOC-Analyst-Detection-Lab) — end-to-end SOC pipeline: Splunk SIEM, Sysmon, detection rules
+- [SOC-Lab-Network-Detection-Telemetry-Analysis](https://github.com/jakemarwaga/SOC-Lab-Network-Detection-Telemetry-Analysis) — network detection and telemetry analysis
 
 ---
 
