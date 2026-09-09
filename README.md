@@ -19,8 +19,8 @@ An LLM classifies unstructured requests by type and urgency, replacing manual tr
 **[Multimodal Data Pipeline](https://github.com/jakemarwaga/multimodal-data-pipeline)** — images and text into one schema
 Ingests images and free-form text, routes each to the appropriate model, and normalizes both outputs into a single structured record written to a datastore. The vision model only transcribes; both branches converge on one extractor, so adding a third input type means adding one branch, not a second pipeline.
 
-**RAG Knowledge Base** — n8n + Supabase pgvector + OpenAI *(private repo)*
-Watches a document folder, indexes it into a vector store, and answers questions with citations — refusing to answer what it does not have. Includes a nightly cleanup for deleted documents behind a guard that fails closed rather than risk wiping the index.
+**[RAG Knowledge Base](https://github.com/jakemarwaga/rag-knowledge-base)** — n8n + Supabase pgvector + OpenAI
+Watches a document folder, indexes it into a vector store, and answers questions with citations — refusing to answer what it does not have. Includes a nightly cleanup for deleted documents behind a guard that fails closed rather than risk wiping the index. The write-up covers the faults found while building, including two that reported success while doing nothing.
 
 ---
 
